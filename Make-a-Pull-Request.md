@@ -66,7 +66,8 @@ Use the comment box to provide more details about your changes. Explain what the
 
 Reference Related Issues (Optional):
 
-If your pull request is related to an issue in the repository (bug report, feature request, etc.), you can reference it by mentioning the issue number in your comment using a hashtag, like "#123".
+If your pull request is related to an issue in the repository (bug report, feature request, etc.), you can reference it by mentioning the issue number in your comment using a hashtag, like Fixes "#123". 
+Here is the full documentation: https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword 
 
 Review Changes and Create Pull Request:
 
