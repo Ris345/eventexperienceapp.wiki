@@ -37,12 +37,14 @@ It's essential to provide a clear and descriptive commit message that explains w
 `git commit -m "Added a new feature"`
 Replace "Added a new feature" with a concise and meaningful description of the changes you made.
 
-# Step 3: Push the Changes to Your Fork
-Push Your Branch to Your Forked Repository on GitHub:
+# Step 3: Push the Changes to the Designated Branch 
+Push Your Branch to Your Designated Branch: 
 
 Push your local branch to your forked repository on GitHub using the following command:
 
-`git push origin my-feature-branch main or any other branch your creating pull request from`
+`git push origin <my-feature-branch> <main or any other branch your creating pull request from>`
+
+note: <> is not part of git syntax and are only used to show two different branches 
 
 Replace "my-feature-branch" with the name of your branch.
 
