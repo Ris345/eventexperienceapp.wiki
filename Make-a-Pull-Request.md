@@ -50,12 +50,11 @@ Replace "my-feature-branch" with the name of your branch.
 
 # Step 4: Create the Pull Request
 
-
 Open your web browser and navigate to your link on our local machine to GitHub.
 
 Initiate the Pull Request:
 
-You should see a banner at the top of the repository indicating that you've pushed a new branch. Click the "Compare & pull request" button next to the banner.
+Press the green button "Pull Request" to initialize pull request 
 
 Provide a Descriptive Title for Your Pull Request:
 
