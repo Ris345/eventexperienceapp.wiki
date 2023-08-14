@@ -49,9 +49,9 @@ note: <> is not part of git syntax and are only used to show two different branc
 Replace "my-feature-branch" with the name of your branch.
 
 # Step 4: Create the Pull Request
-Go to Your Forked Repository on GitHub:
 
-Open your web browser and navigate to your forked repository on GitHub.
+
+Open your web browser and navigate to your link on our local machine to GitHub.
 
 Initiate the Pull Request:
 
